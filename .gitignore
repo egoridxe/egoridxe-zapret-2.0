@@ -1,0 +1,8 @@
+blockcheck.log
+bin/blockcheck/blockcheck.log
+utils/test results/*.txt
+ipset_switched.flag
+lists/ipset-all.test-backup.txt
+*.zip
+*.rar
+*.7z
